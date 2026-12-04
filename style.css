@@ -9,12 +9,12 @@ a{color:var(--amber);text-underline-offset:3px}
 nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:56px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.01em}
 .brand img{width:34px;height:34px;border-radius:9px}
-nav .links{display:flex;gap:18px;font:500 12px/1 "Geist Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+nav .links{display:flex;gap:22px;font:500 15px/1 "Geist",system-ui,sans-serif}
 nav .links a{color:var(--ink2);text-decoration:none}nav .links a:hover,nav .links a[aria-current]{color:var(--ink)}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.05);border:1px solid var(--hair);font:500 11px/1 "Geist Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--hair);font:500 13px/1 "Geist",system-ui,sans-serif;color:var(--ink2)}
 .pill i{width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 8px var(--amber)}
-h1{font-size:clamp(36px,8vw,56px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:20px 0 14px}
-h1 em{font-style:normal;background:linear-gradient(90deg,var(--amber),var(--amber2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{text-wrap:balance;font-size:clamp(36px,8vw,56px);line-height:1.04;letter-spacing:-.035em;font-weight:800;margin:20px 0 14px}
+h1 em{font:italic 400 1.12em/1 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;padding-right:.06em;background:linear-gradient(90deg,var(--amber),var(--amber2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .lede{color:var(--ink2);font-size:19px;max-width:560px;margin:0 0 36px}
 h2{font-size:22px;letter-spacing:-.02em;font-weight:700;margin:40px 0 8px}
 p,li{color:var(--ink2)}strong{color:var(--ink);font-weight:600}
@@ -22,13 +22,27 @@ ul{padding-left:20px}li{margin:6px 0}
 .bezel{padding:5px;border-radius:28px;background:var(--frame);margin:28px 0}
 .core{border-radius:23px;background:var(--core);padding:24px 24px 20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
 .core h2:first-child{margin-top:0}
-.meta{font:500 12px/1.6 "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.meta{font-size:14px;color:var(--ink3)}
 footer{margin-top:64px;padding-top:24px;color:var(--ink3);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer a{color:var(--ink3)}
 .wm{font-weight:800;font-size:22px;letter-spacing:-.03em;line-height:1}
 .wm .i{position:relative;display:inline-block}
 .wm .i:after{content:"";position:absolute;left:50%;top:.04em;width:.21em;height:.21em;border-radius:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--amber),var(--amber2));box-shadow:0 0 .3em rgba(255,181,71,.8)}
-@media (max-width:420px){nav .links{gap:14px;font-size:11px}}
+@media (max-width:420px){nav .links{gap:16px;font-size:14px}}
 .get{display:inline-flex;align-items:center;gap:14px;padding:6px 6px 6px 22px;margin:-12px 0 8px;border-radius:99px;background:linear-gradient(90deg,var(--amber),var(--amber2));color:#140b02;font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 8px 30px rgba(255,138,61,.28),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .2s ease}
 .get:hover{transform:translateY(-1px)}.get:active{transform:scale(.98)}
 .get i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(20,11,2,.14);font-style:normal;font-size:17px}
+::selection{background:rgba(255,181,71,.32);color:var(--ink)}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:6px}
+.wrap.home{max-width:1080px}
+.hero{display:grid;gap:56px;align-items:center}
+.stage{position:relative;height:540px;max-width:440px;width:100%;margin:0 auto}
+.phone{position:absolute;width:236px;aspect-ratio:600/1304;padding:6px;border-radius:44px;background:linear-gradient(150deg,#4a4a50,#18181b 38%,#0e0e10 62%,#3a3a40);box-shadow:0 40px 80px -24px rgba(0,0,0,.85),0 12px 30px -10px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.1)}
+.phone img{display:block;width:100%;height:100%;border-radius:38px}
+.phone.back{left:0;top:40px;transform:rotate(-6deg);opacity:.72}
+.phone.front{right:0;top:0;transform:rotate(3deg)}
+.chip{position:absolute;left:8px;bottom:40px;display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border-radius:99px;background:rgba(22,22,26,.62);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);box-shadow:0 14px 34px -12px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.1);font-weight:600;font-size:15px;color:var(--ink)}
+.chip i{width:8px;height:8px;border-radius:50%;background:#5fe3a8;box-shadow:0 0 10px #5fe3a8}
+.duo{margin-top:72px}
+@media (min-width:900px){.hero{grid-template-columns:1.1fr .9fr;gap:40px}.hero .copy{padding-bottom:24px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.duo .bezel{margin:0}}
+@media (max-width:520px){.stage{height:430px;max-width:340px}.phone{width:186px;border-radius:36px;padding:5px}.phone img{border-radius:31px}.chip{font-size:14px;bottom:24px}.phone.back{left:12px}.duo{margin-top:48px}}
