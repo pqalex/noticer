@@ -34,15 +34,3 @@ footer a{color:var(--ink3)}
 .get i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(20,11,2,.14);font-style:normal;font-size:17px}
 ::selection{background:rgba(255,181,71,.32);color:var(--ink)}
 a:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:6px}
-.wrap.home{max-width:1080px}
-.hero{display:grid;gap:56px;align-items:center}
-.stage{position:relative;height:540px;max-width:440px;width:100%;margin:0 auto}
-.phone{position:absolute;width:236px;aspect-ratio:600/1304;padding:6px;border-radius:44px;background:linear-gradient(150deg,#4a4a50,#18181b 38%,#0e0e10 62%,#3a3a40);box-shadow:0 40px 80px -24px rgba(0,0,0,.85),0 12px 30px -10px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.1)}
-.phone img{display:block;width:100%;height:100%;border-radius:38px}
-.phone.back{left:0;top:40px;transform:rotate(-6deg);opacity:.72}
-.phone.front{right:0;top:0;transform:rotate(3deg)}
-.chip{position:absolute;left:8px;bottom:40px;display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border-radius:99px;background:rgba(22,22,26,.62);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);box-shadow:0 14px 34px -12px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.1);font-weight:600;font-size:15px;color:var(--ink)}
-.chip i{width:8px;height:8px;border-radius:50%;background:#5fe3a8;box-shadow:0 0 10px #5fe3a8}
-.duo{margin-top:72px}
-@media (min-width:900px){.hero{grid-template-columns:1.1fr .9fr;gap:40px}.hero .copy{padding-bottom:24px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.duo .bezel{margin:0}}
-@media (max-width:520px){.stage{height:430px;max-width:340px}.phone{width:186px;border-radius:36px;padding:5px}.phone img{border-radius:31px}.chip{font-size:14px;bottom:24px}.phone.back{left:12px}.duo{margin-top:48px}}
