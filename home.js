@@ -1,5 +1,5 @@
 (() => {
-  if (/Android/i.test(navigator.userAgent)) { document.documentElement.classList.add('android'); document.querySelectorAll('.get span').forEach(s => { s.textContent = 'iPhone only for now'; }); const m = document.querySelector('.mini'); if (m) m.remove(); }
+  if (/Android/i.test(navigator.userAgent)) { document.documentElement.classList.add('android'); const m = document.querySelector('.mini'); if (m) m.remove(); }
   const seen = (el, fn, threshold) => new IntersectionObserver(es => fn(es[0].isIntersecting), { threshold }).observe(el);
 
   // Power blocks loop only while on screen, and start from the top each time they come back.
