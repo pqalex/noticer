@@ -199,3 +199,7 @@ body.home footer{margin-top:72px}
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{transition-duration:0s!important;transition-delay:0s!important;animation:none!important}
 }
+.cta::after{content:"Your first week is free · iPhone";display:block;margin:12px 0 0;font-size:14px;color:var(--ink3)}
+.end::after{content:"Your first week is free";display:block;margin:14px 0 0;font-size:14px;color:var(--ink3)}
+html.android .cta::after,html.android .end::after{content:"Android is on the way."}
+html.android .get,html.android .dock{pointer-events:none;opacity:.55}
